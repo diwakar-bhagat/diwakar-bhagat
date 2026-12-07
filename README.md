@@ -15,7 +15,7 @@
 <div align="center">
 
 <p align="center">
-<a href="https://linkedin.com/in/diwakarbhagat"><img src="./.github/assets/readme-aura-component-3-e6f7711d.svg" width="120" height="44" /></a><a href="https://x.com/Diwakarjiii"><img src="./.github/assets/readme-aura-component-4-bbaeb461.svg" width="138" height="44" /></a><a href="https://diwakar-bhagat.github.io/"><img src="./.github/assets/readme-aura-component-5-e7b8973a.svg" width="160" height="44" /></a><a href="mailto:diwakarkumarbhagat7@gmail.com"><img src="./.github/assets/readme-aura-component-6-16737931.svg" width="110" height="44" /></a>
+<a href="https://linkedin.com/in/diwakarbhagat"><img src="./.github/assets/readme-aura-component-3-e6f7711d.svg" width="120" height="44" /></a><a href="https://x.com/Diwakarjiii"><img src="./.github/assets/readme-aura-component-4-bbaeb461.svg" width="138" height="44" /></a><a href="https://diwakarbhagat.com"><img src="./.github/assets/readme-aura-component-5-e7b8973a.svg" width="160" height="44" /></a><a href="mailto:diwakarkumarbhagat7@gmail.com"><img src="./.github/assets/readme-aura-component-6-16737931.svg" width="110" height="44" /></a>
 </p>
 
 </div>
