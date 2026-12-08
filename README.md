@@ -1,21 +1,69 @@
 <a href="https://diwakarbhagat.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/cinema-1-dark.svg">
-  <img src="https://diwakarbhagat.com/readme/cinema-1-light.svg" alt="Showdown at noon: a pencil cowboy and an orange robot draw, the robot's hat flies off" width="830" height="220">
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/header-en-dark.svg">
+  <img src="https://diwakarbhagat.com/readme/header-en-light.svg" alt="Diwakar Bhagat, hand-lettered in pencil, with a small sketched man sitting on the B" width="830" height="190">
+</picture></a>
+
+<p align="right"><a href="https://github.com/diwakar-bhagat"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/tab-en-on-dark.svg">
+  <img src="https://diwakarbhagat.com/readme/tab-en-on-light.svg" alt="English" width="96" height="34">
+</picture></a> <a href="https://github.com/diwakar-bhagat/diwakar-bhagat/blob/main/README.ja.md"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/tab-ja-off-dark.svg">
+  <img src="https://diwakarbhagat.com/readme/tab-ja-off-light.svg" alt="日本語" width="96" height="34">
+</picture></a></p>
+
+<a href="https://diwakarbhagat.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/cold-en-dark.svg">
+  <img src="https://diwakarbhagat.com/readme/cold-en-light.svg" alt="He kneels in tall grass under a huge sky, a panda's paw on his shoulder" width="830" height="300">
 </picture></a>
 
 <a href="https://diwakarbhagat.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/cinema-2-dark.svg">
-  <img src="https://diwakarbhagat.com/readme/cinema-2-light.svg" alt="Bullet time: a figure in a long coat bends back as slow bullets pass over him" width="830" height="230">
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/title-en-dark.svg">
+  <img src="https://diwakarbhagat.com/readme/title-en-light.svg" alt="The Secret Life of Diwakar Bhagat. 72 hours earlier" width="830" height="200">
 </picture></a>
 
 <a href="https://diwakarbhagat.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/cinema-3-dark.svg">
-  <img src="https://diwakarbhagat.com/readme/cinema-3-light.svg" alt="A manga katana duel under a cherry branch between a ronin and a panda samurai" width="830" height="240">
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/ch1-en-dark.svg">
+  <img src="https://diwakarbhagat.com/readme/ch1-en-light.svg" alt="Chapter 1, Showdown at noon: a standoff with an orange robot; another robot runs off with his pencil" width="830" height="220">
 </picture></a>
 
 <a href="https://diwakarbhagat.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/cinema-4-dark.svg">
-  <img src="https://diwakarbhagat.com/readme/cinema-4-light.svg" alt="An armoured hero and a rope acrobat defeat a masked tyrant, then share tea with a panda" width="830" height="260">
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/ch2-en-dark.svg">
+  <img src="https://diwakarbhagat.com/readme/ch2-en-light.svg" alt="Chapter 2, Bullet time: he bends back as slow bullets pass; an agent drops a cherry petal" width="830" height="230">
 </picture></a>
 
-<!-- 鉛筆劇場. Generated from github.com/diwakar-bhagat/Portfolio (src/readme). Edit there, not here. -->
+<a href="https://diwakarbhagat.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/ch3-en-dark.svg">
+  <img src="https://diwakarbhagat.com/readme/ch3-en-light.svg" alt="Chapter 3, The duel: a katana duel with a panda samurai under a cherry branch" width="830" height="240">
+</picture></a>
+
+<a href="https://diwakarbhagat.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/sea-en-dark.svg">
+  <img src="https://diwakarbhagat.com/readme/sea-en-light.svg" alt="Dusk: he sits alone on a rock by the sea" width="830" height="280">
+</picture></a>
+
+<a href="https://diwakarbhagat.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/ch4-en-dark.svg">
+  <img src="https://diwakarbhagat.com/readme/ch4-en-light.svg" alt="Chapter 4, The battle of steel: beam against beam with Iron Mask, who is erasing the line" width="830" height="260">
+</picture></a>
+
+<a href="https://diwakarbhagat.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/face-en-dark.svg">
+  <img src="https://diwakarbhagat.com/readme/face-en-light.svg" alt="The iron mask cracks: under it is his own face, half in shadow" width="830" height="300">
+</picture></a>
+
+<a href="https://diwakarbhagat.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/answer-en-dark.svg">
+  <img src="https://diwakarbhagat.com/readme/answer-en-light.svg" alt="He gives his shadow self the pencil; the line redraws itself; a panda brings tea" width="830" height="240">
+</picture></a>
+
+<a href="https://diwakarbhagat.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/credits-en-dark.svg">
+  <img src="https://diwakarbhagat.com/readme/credits-en-light.svg" alt="Credits: Diwakar Bhagat bows, Claude sensei bows" width="830" height="300">
+</picture></a>
+
+<a href="https://diwakarbhagat.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/footer-en-dark.svg">
+  <img src="https://diwakarbhagat.com/readme/footer-en-light.svg" alt="After the credits: iron horns push up through the line again. To be continued" width="830" height="170">
+</picture></a>
+
+<!-- The Secret Life of Diwakar Bhagat. Generated from github.com/diwakar-bhagat/Portfolio (src/readme). Edit there, not here. -->
