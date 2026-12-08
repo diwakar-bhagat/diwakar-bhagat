@@ -1,22 +1,21 @@
-<a href="https://diwakarbhagat.com">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/header-dark.svg">
-  <img src="https://diwakarbhagat.com/readme/header-light.svg" alt="Diwakar Bhagat" width="830" height="100">
-</picture>
-</a>
+<a href="https://diwakarbhagat.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/cinema-1-dark.svg">
+  <img src="https://diwakarbhagat.com/readme/cinema-1-light.svg" alt="Showdown at noon: a pencil cowboy and an orange robot draw, the robot's hat flies off" width="830" height="220">
+</picture></a>
 
-AI engineer in Model Town, New Delhi. I build backend and payment systems that run in stores every day, and AI products I ship on my own. Studying AI and machine learning at B.M. Institute of Engineering & Technology.
+<a href="https://diwakarbhagat.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/cinema-2-dark.svg">
+  <img src="https://diwakarbhagat.com/readme/cinema-2-light.svg" alt="Bullet time: a figure in a long coat bends back as slow bullets pass over him" width="830" height="230">
+</picture></a>
 
-- **Pine Labs payments on Odoo 19 POS**, live in 6 stores, 150–200 bills a store a day. [Case study](https://diwakarbhagat.com/work/pine-labs-odoo)
-- **HireOX.AI**, AI mock interviews with scored answers, about 10 paying users. [hireox.in](https://hireox.in) · [Case study](https://diwakarbhagat.com/work/hireox)
-- **TruTrace**, checks LLM answers against their sources: 38/70 → 55/70 correct in internal runs. [Case study](https://diwakarbhagat.com/work/trutrace)
+<a href="https://diwakarbhagat.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/cinema-3-dark.svg">
+  <img src="https://diwakarbhagat.com/readme/cinema-3-light.svg" alt="A manga katana duel under a cherry branch between a ronin and a panda samurai" width="830" height="240">
+</picture></a>
 
-Open to freelance and full-time work in AI and software engineering.
-[diwakarbhagat.pro@gmail.com](mailto:diwakarbhagat.pro@gmail.com) · [+91 70489 80055](tel:+917048980055) · [diwakarbhagat.com](https://diwakarbhagat.com)
+<a href="https://diwakarbhagat.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/cinema-4-dark.svg">
+  <img src="https://diwakarbhagat.com/readme/cinema-4-light.svg" alt="An armoured hero and a rope acrobat defeat a masked tyrant, then share tea with a panda" width="830" height="260">
+</picture></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/foot-dark.svg">
-  <img src="https://diwakarbhagat.com/readme/foot-light.svg" alt="Visits to diwakarbhagat.com" width="830" height="104">
-</picture>
-
-<!-- Generated from github.com/diwakar-bhagat/Portfolio (src/readme). Edit there, not here. -->
+<!-- 鉛筆劇場. Generated from github.com/diwakar-bhagat/Portfolio (src/readme). Edit there, not here. -->
