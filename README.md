@@ -1,88 +1,88 @@
 <a href="https://diwakarbhagat.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/header-dark.svg?v=mxe3zdgd">
-  <img src="https://diwakarbhagat.com/readme/header-light.svg?v=mxe3zdgd" alt="Diwakar Bhagat, hand-lettered in pencil, with a small sketched man sitting on the B" width="830" height="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/header-dark.svg?v=mxe41js0">
+  <img src="https://diwakarbhagat.com/readme/header-light.svg?v=mxe41js0" alt="Diwakar Bhagat, hand-lettered in pencil, with a small sketched man sitting on the B" width="830" height="320">
 </picture></a>
 
 <details>
-<summary><img src="https://diwakarbhagat.com/readme/nav-about.svg?v=mxe3zdgd" alt="about" width="145" height="64"></summary>
+<summary><img src="https://diwakarbhagat.com/readme/nav-about.svg?v=mxe41js0" alt="about" width="145" height="64"></summary>
 
-<img src="https://diwakarbhagat.com/readme/nav-about-scene.svg?v=mxe3zdgd" alt="about: the sketch man waves, sparkles around him" width="830" height="280">
-<p><a href="https://diwakarbhagat.com"><img src="https://diwakarbhagat.com/readme/chip-about-me.svg?v=mxe3zdgd" alt="about me" width="160" height="52"></a> <a href="https://diwakarbhagat.com/resume.pdf"><img src="https://diwakarbhagat.com/readme/chip-resume.svg?v=mxe3zdgd" alt="resume" width="133" height="52"></a> <a href="https://diwakarbhagat.com/movie"><img src="https://diwakarbhagat.com/readme/chip-the-film.svg?v=mxe3zdgd" alt="the film" width="139" height="52"></a></p>
+<img src="https://diwakarbhagat.com/readme/nav-about-scene.svg?v=mxe41js0" alt="about: the sketch man waves, sparkles around him" width="830" height="280">
+<p><a href="https://diwakarbhagat.com"><img src="https://diwakarbhagat.com/readme/chip-about-me.svg?v=mxe41js0" alt="about me" width="160" height="52"></a> <a href="https://diwakarbhagat.com/resume.pdf"><img src="https://diwakarbhagat.com/readme/chip-resume.svg?v=mxe41js0" alt="resume" width="133" height="52"></a> <a href="https://diwakarbhagat.com/movie"><img src="https://diwakarbhagat.com/readme/chip-the-film.svg?v=mxe41js0" alt="the film" width="139" height="52"></a></p>
 </details>
 <details>
-<summary><img src="https://diwakarbhagat.com/readme/nav-work.svg?v=mxe3zdgd" alt="work" width="126" height="64"></summary>
+<summary><img src="https://diwakarbhagat.com/readme/nav-work.svg?v=mxe41js0" alt="work" width="126" height="64"></summary>
 
-<img src="https://diwakarbhagat.com/readme/nav-work-scene.svg?v=mxe3zdgd" alt="work: the sketch man's portrait taped up, a cursor clicking it" width="830" height="280">
-<p><a href="https://hireox.in"><img src="https://diwakarbhagat.com/readme/chip-hireox.svg?v=mxe3zdgd" alt="hireox" width="120" height="52"></a> <a href="https://trutrace.pages.dev"><img src="https://diwakarbhagat.com/readme/chip-trutrace.svg?v=mxe3zdgd" alt="trutrace" width="150" height="52"></a> <a href="https://insee.in"><img src="https://diwakarbhagat.com/readme/chip-insee.svg?v=mxe3zdgd" alt="insee" width="105" height="52"></a> <a href="https://diwakarbhagat.com/work/pine-labs-odoo"><img src="https://diwakarbhagat.com/readme/chip-pine-labs.svg?v=mxe3zdgd" alt="pine labs" width="153" height="52"></a> <a href="https://zenzebra.in"><img src="https://diwakarbhagat.com/readme/chip-zenzebra.svg?v=mxe3zdgd" alt="zenzebra" width="158" height="52"></a> <a href="https://diwakarbhagat.com/movie"><img src="https://diwakarbhagat.com/readme/chip-the-film.svg?v=mxe3zdgd" alt="the film" width="139" height="52"></a></p>
+<img src="https://diwakarbhagat.com/readme/nav-work-scene.svg?v=mxe41js0" alt="work: the sketch man's portrait taped up, a cursor clicking it" width="830" height="280">
+<p><a href="https://hireox.in"><img src="https://diwakarbhagat.com/readme/chip-hireox.svg?v=mxe41js0" alt="hireox" width="120" height="52"></a> <a href="https://trutrace.pages.dev"><img src="https://diwakarbhagat.com/readme/chip-trutrace.svg?v=mxe41js0" alt="trutrace" width="150" height="52"></a> <a href="https://insee.in"><img src="https://diwakarbhagat.com/readme/chip-insee.svg?v=mxe41js0" alt="insee" width="105" height="52"></a> <a href="https://diwakarbhagat.com/work/pine-labs-odoo"><img src="https://diwakarbhagat.com/readme/chip-pine-labs.svg?v=mxe41js0" alt="pine labs" width="153" height="52"></a> <a href="https://zenzebra.in"><img src="https://diwakarbhagat.com/readme/chip-zenzebra.svg?v=mxe41js0" alt="zenzebra" width="158" height="52"></a> <a href="https://diwakarbhagat.com/movie"><img src="https://diwakarbhagat.com/readme/chip-the-film.svg?v=mxe41js0" alt="the film" width="139" height="52"></a></p>
 </details>
 <details>
-<summary><img src="https://diwakarbhagat.com/readme/nav-connect.svg?v=mxe3zdgd" alt="connect" width="185" height="64"></summary>
+<summary><img src="https://diwakarbhagat.com/readme/nav-connect.svg?v=mxe41js0" alt="connect" width="185" height="64"></summary>
 
-<img src="https://diwakarbhagat.com/readme/nav-connect-scene.svg?v=mxe3zdgd" alt="connect: LinkedIn, X and GitHub pop up beside the sketch man" width="830" height="280">
-<p><a href="https://www.linkedin.com/in/diwakarbhagat"><img src="https://diwakarbhagat.com/readme/chip-linkedin.svg?v=mxe3zdgd" alt="linkedin" width="135" height="52"></a> <a href="https://x.com/Diwakarjiii"><img src="https://diwakarbhagat.com/readme/chip-x.svg?v=mxe3zdgd" alt="x" width="56" height="52"></a> <a href="https://github.com/diwakar-bhagat"><img src="https://diwakarbhagat.com/readme/chip-github.svg?v=mxe3zdgd" alt="github" width="120" height="52"></a> <a href="https://www.reddit.com/user/D_SLimSHady/"><img src="https://diwakarbhagat.com/readme/chip-reddit.svg?v=mxe3zdgd" alt="reddit" width="117" height="52"></a> <a href="mailto:diwakarbhagat.pro@gmail.com"><img src="https://diwakarbhagat.com/readme/chip-email.svg?v=mxe3zdgd" alt="email" width="105" height="52"></a> <a href="https://diwakarbhagat.com"><img src="https://diwakarbhagat.com/readme/chip-website.svg?v=mxe3zdgd" alt="website" width="136" height="52"></a></p>
+<img src="https://diwakarbhagat.com/readme/nav-connect-scene.svg?v=mxe41js0" alt="connect: LinkedIn, X and GitHub pop up beside the sketch man" width="830" height="280">
+<p><a href="https://www.linkedin.com/in/diwakarbhagat"><img src="https://diwakarbhagat.com/readme/chip-linkedin.svg?v=mxe41js0" alt="linkedin" width="135" height="52"></a> <a href="https://x.com/Diwakarjiii"><img src="https://diwakarbhagat.com/readme/chip-x.svg?v=mxe41js0" alt="x" width="56" height="52"></a> <a href="https://github.com/diwakar-bhagat"><img src="https://diwakarbhagat.com/readme/chip-github.svg?v=mxe41js0" alt="github" width="120" height="52"></a> <a href="https://www.reddit.com/user/D_SLimSHady/"><img src="https://diwakarbhagat.com/readme/chip-reddit.svg?v=mxe41js0" alt="reddit" width="117" height="52"></a> <a href="mailto:diwakarbhagat.pro@gmail.com"><img src="https://diwakarbhagat.com/readme/chip-email.svg?v=mxe41js0" alt="email" width="105" height="52"></a> <a href="https://diwakarbhagat.com"><img src="https://diwakarbhagat.com/readme/chip-website.svg?v=mxe41js0" alt="website" width="136" height="52"></a></p>
 </details>
 
-<p align="center"><img src="https://diwakarbhagat.com/readme/fuel.svg?v=mxe3zdgd" alt="fuelled by" width="830" height="58"></p>
-<p align="center"><a href="https://diwakarbhagat.com"><img src="https://diwakarbhagat.com/readme/fuel-americano.svg?v=mxe3zdgd" alt="americano" width="160" height="160"></a> <a href="https://claude.ai"><img src="https://diwakarbhagat.com/readme/fuel-claude.svg?v=mxe3zdgd" alt="claude" width="160" height="160"></a> <a href="https://diwakarbhagat.com"><img src="https://diwakarbhagat.com/readme/fuel-llm.svg?v=mxe3zdgd" alt="llm" width="160" height="160"></a> <a href="https://hireox.in"><img src="https://diwakarbhagat.com/readme/fuel-hireox.svg?v=mxe3zdgd" alt="hireox" width="160" height="160"></a> <a href="https://insee.in"><img src="https://diwakarbhagat.com/readme/fuel-insee.svg?v=mxe3zdgd" alt="insee" width="160" height="160"></a></p>
+<p align="center"><img src="https://diwakarbhagat.com/readme/fuel.svg?v=mxe41js0" alt="fuelled by" width="830" height="58"></p>
+<p align="center"><a href="https://diwakarbhagat.com"><img src="https://diwakarbhagat.com/readme/fuel-americano.svg?v=mxe41js0" alt="americano" width="160" height="160"></a> <a href="https://claude.ai"><img src="https://diwakarbhagat.com/readme/fuel-claude.svg?v=mxe41js0" alt="claude" width="160" height="160"></a> <a href="https://diwakarbhagat.com"><img src="https://diwakarbhagat.com/readme/fuel-llm.svg?v=mxe41js0" alt="llm" width="160" height="160"></a> <a href="https://hireox.in"><img src="https://diwakarbhagat.com/readme/fuel-hireox.svg?v=mxe41js0" alt="hireox" width="160" height="160"></a> <a href="https://insee.in"><img src="https://diwakarbhagat.com/readme/fuel-insee.svg?v=mxe41js0" alt="insee" width="160" height="160"></a></p>
 
 <a href="https://diwakarbhagat.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/cold-dark.svg?v=mxe3zdgd">
-  <img src="https://diwakarbhagat.com/readme/cold-light.svg?v=mxe3zdgd" alt="He kneels in tall grass under a huge sky, a panda's paw on his shoulder" width="830" height="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/cold-dark.svg?v=mxe41js0">
+  <img src="https://diwakarbhagat.com/readme/cold-light.svg?v=mxe41js0" alt="He kneels in tall grass under a huge sky, a panda's paw on his shoulder" width="830" height="320">
 </picture></a>
 
 <a href="https://diwakarbhagat.com/movie"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/title-dark.svg?v=mxe3zdgd">
-  <img src="https://diwakarbhagat.com/readme/title-light.svg?v=mxe3zdgd" alt="The Secret Life of Diwakar Bhagat. 72 hours earlier" width="830" height="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/title-dark.svg?v=mxe41js0">
+  <img src="https://diwakarbhagat.com/readme/title-light.svg?v=mxe41js0" alt="The Secret Life of Diwakar Bhagat. 72 hours earlier" width="830" height="320">
 </picture></a>
 
 <a href="https://diwakarbhagat.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/ch1-dark.svg?v=mxe3zdgd">
-  <img src="https://diwakarbhagat.com/readme/ch1-light.svg?v=mxe3zdgd" alt="Chapter 1, Showdown at noon: a standoff with an orange robot; another robot runs off with his pencil" width="830" height="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/ch1-dark.svg?v=mxe41js0">
+  <img src="https://diwakarbhagat.com/readme/ch1-light.svg?v=mxe41js0" alt="Chapter 1, Showdown at noon: a standoff with an orange robot; another robot runs off with his pencil" width="830" height="320">
 </picture></a>
 
 <a href="https://diwakarbhagat.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/ch2-dark.svg?v=mxe3zdgd">
-  <img src="https://diwakarbhagat.com/readme/ch2-light.svg?v=mxe3zdgd" alt="Chapter 2, Bullet time: he bends back as slow bullets pass; an agent drops a cherry petal" width="830" height="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/ch2-dark.svg?v=mxe41js0">
+  <img src="https://diwakarbhagat.com/readme/ch2-light.svg?v=mxe41js0" alt="Chapter 2, Bullet time: he bends back as slow bullets pass; an agent drops a cherry petal" width="830" height="320">
 </picture></a>
 
 <a href="https://diwakarbhagat.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/ch3-dark.svg?v=mxe3zdgd">
-  <img src="https://diwakarbhagat.com/readme/ch3-light.svg?v=mxe3zdgd" alt="Chapter 3, The duel: a katana duel with a panda samurai under a cherry branch" width="830" height="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/ch3-dark.svg?v=mxe41js0">
+  <img src="https://diwakarbhagat.com/readme/ch3-light.svg?v=mxe41js0" alt="Chapter 3, The duel: a katana duel with a panda samurai under a cherry branch" width="830" height="320">
 </picture></a>
 
 <a href="https://diwakarbhagat.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/sea-dark.svg?v=mxe3zdgd">
-  <img src="https://diwakarbhagat.com/readme/sea-light.svg?v=mxe3zdgd" alt="Dusk: he sits alone on a rock by the sea" width="830" height="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/sea-dark.svg?v=mxe41js0">
+  <img src="https://diwakarbhagat.com/readme/sea-light.svg?v=mxe41js0" alt="Dusk: he sits alone on a rock by the sea" width="830" height="320">
 </picture></a>
 
 <a href="https://diwakarbhagat.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/ch4-dark.svg?v=mxe3zdgd">
-  <img src="https://diwakarbhagat.com/readme/ch4-light.svg?v=mxe3zdgd" alt="Chapter 4, The battle of steel: beam against beam with Iron Mask, who is erasing the line" width="830" height="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/ch4-dark.svg?v=mxe41js0">
+  <img src="https://diwakarbhagat.com/readme/ch4-light.svg?v=mxe41js0" alt="Chapter 4, The battle of steel: beam against beam with Iron Mask, who is erasing the line" width="830" height="320">
 </picture></a>
 
 <a href="https://diwakarbhagat.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/face-dark.svg?v=mxe3zdgd">
-  <img src="https://diwakarbhagat.com/readme/face-light.svg?v=mxe3zdgd" alt="The iron mask cracks: under it is his own face, half in shadow" width="830" height="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/face-dark.svg?v=mxe41js0">
+  <img src="https://diwakarbhagat.com/readme/face-light.svg?v=mxe41js0" alt="The iron mask cracks: under it is his own face, half in shadow" width="830" height="320">
 </picture></a>
 
 <a href="https://diwakarbhagat.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/answer-dark.svg?v=mxe3zdgd">
-  <img src="https://diwakarbhagat.com/readme/answer-light.svg?v=mxe3zdgd" alt="He gives his shadow self the pencil; the line redraws itself; a panda brings tea" width="830" height="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/answer-dark.svg?v=mxe41js0">
+  <img src="https://diwakarbhagat.com/readme/answer-light.svg?v=mxe41js0" alt="He gives his shadow self the pencil; the line redraws itself; a panda brings tea" width="830" height="320">
 </picture></a>
 
 <a href="https://diwakarbhagat.com/movie"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/credits-dark.svg?v=mxe3zdgd">
-  <img src="https://diwakarbhagat.com/readme/credits-light.svg?v=mxe3zdgd" alt="Credits: Diwakar Bhagat bows, Claude sensei bows" width="830" height="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/credits-dark.svg?v=mxe41js0">
+  <img src="https://diwakarbhagat.com/readme/credits-light.svg?v=mxe41js0" alt="Credits: Diwakar Bhagat bows, Claude sensei bows" width="830" height="320">
 </picture></a>
 
 <a href="https://github.com/diwakar-bhagat"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/garden-dark.svg?v=mxe3zdgd">
-  <img src="https://diwakarbhagat.com/readme/garden-light.svg?v=mxe3zdgd" alt="A panda waters a garden grown from a year of GitHub contributions, then falls asleep" width="830" height="167">
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/garden-dark.svg?v=mxe41js0">
+  <img src="https://diwakarbhagat.com/readme/garden-light.svg?v=mxe41js0" alt="A panda waters a garden grown from a year of GitHub contributions, then falls asleep" width="830" height="167">
 </picture></a>
 
 <a href="https://diwakarbhagat.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/footer-dark.svg?v=mxe3zdgd">
-  <img src="https://diwakarbhagat.com/readme/footer-light.svg?v=mxe3zdgd" alt="After the credits: iron horns push up through the line again. To be continued" width="830" height="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://diwakarbhagat.com/readme/footer-dark.svg?v=mxe41js0">
+  <img src="https://diwakarbhagat.com/readme/footer-light.svg?v=mxe41js0" alt="After the credits: iron horns push up through the line again. To be continued" width="830" height="320">
 </picture></a>
 
 <!-- The Secret Life of Diwakar Bhagat. Generated from github.com/diwakar-bhagat/Portfolio (src/readme). Edit there, not here. -->
